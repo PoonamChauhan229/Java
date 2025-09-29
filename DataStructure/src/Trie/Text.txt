@@ -1,0 +1,76 @@
+Trie Data Structure
+This is also known as
+Prefix
+Digital serach
+Retrieval Search
+
+The name TRIE comes from Retrival Search its said because >> particular word exists or not
+
+Prefix >
+"apple"
+"app"
+
+Prefix
+apple
+a
+ap
+app
+appl
+
+
+Common Prefix:
+app
+
+there their
+common Prefix > the
+
+If a huge dataset has to be stored , then Trie datastructure first serches for an common information
+and then stores first
+In case
+1st the and then ir
+1st app and then le
+
+
+
+TRie ?
+
+words[]="the","a","there","their","any"
+Here i have array of strings
+Its an Tree itself
+
+Binary Tree > explain atmax we can 2
+
+If an Node can have multiple children Node, it can be go 1 lakh as well
+so we can its an K array Tree and its an heavy Tree
+and our Trie i also an K array Tree
+Its used for fast Search Tree
+Root is an empty Node
+Prefix is not repeated
+We have to mention the End of Word(EOW)
+
+
+Then ,
+how we write the code
+in Binary we stored data, left right >> initial class
+
+but in Trie , as its an K th array
+if its a-z > 26 nodes
+A-Z > 26 nodes
+a-z A-Z and special characters > 256 nodes
+
+Right now , just 26 charcters we will see
+
+class Node{
+Node[] children;
+boolean endOfWord;
+}
+
+Search below
+key="thier"
+key="thor"
+key="an"
+
+
+
+
+
